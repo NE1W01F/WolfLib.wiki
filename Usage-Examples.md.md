@@ -14,7 +14,7 @@ int main()
     if(!Function::Init_SetUp()){
         return 1; // ERROR
     }
-
+    // Load User32.dll with LoadLibraryA that was found when you called Init_Setup()
     PVOID user32 = Function::call::loadLibraryA("user32.dll");
     
     // Create a function pointer with the correct signature
