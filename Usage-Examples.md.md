@@ -2,7 +2,7 @@
 
 In this section, we provide some basic usage examples to help you get started with WolfLtd. These examples are intended for testing purposes and may not cover all possible use cases.
 
-## Example 1: Finding and Calling Windows API Functions
+# Example: Finding and Calling Windows API Functions
 
 ```cpp
 #include "Memory.h"
